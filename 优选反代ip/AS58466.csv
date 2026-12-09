@@ -1,0 +1,11 @@
+IP地址,端口号,TLS,数据中心,IP位置,地区,城市,地区(中文),国家,城市(中文),国旗,网络延迟,出站IP,出站IP类型,出站IP位置,IPS类型,ASN号码,ASN组织,访问协议,TLS版本,SNI,HTTP版本,WARP,Gateway,RBI,密钥交换,时间戳
+106.75.189.42,2053,true,NRT,JP,Asia Pacific,Tokyo,亚洲,日本,东京,🇯🇵,268 ms,2600:3c18::2000:fcff:fec3:802c,IPv6,日本,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.164.232,2096,true,NRT,JP,Asia Pacific,Tokyo,亚洲,日本,东京,🇯🇵,270 ms,2600:3c18::2000:34ff:fe26:7efa,IPv6,日本,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.145.248,2053,true,NRT,JP,Asia Pacific,Tokyo,亚洲,日本,东京,🇯🇵,271 ms,2600:3c18::2000:4aff:fede:a153,IPv6,日本,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.152.66,2053,true,NRT,JP,Asia Pacific,Tokyo,亚洲,日本,东京,🇯🇵,272 ms,2600:3c18::2000:e1ff:fe05:3b2d,IPv6,日本,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.162.151,2053,true,NRT,JP,Asia Pacific,Tokyo,亚洲,日本,东京,🇯🇵,284 ms,2600:3c18::2000:6ff:fe60:3935,IPv6,日本,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.164.94,2053,true,NRT,JP,Asia Pacific,Tokyo,亚洲,日本,东京,🇯🇵,288 ms,2600:3c18::2000:dff:fe60:139b,IPv6,日本,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.175.74,2053,true,LAX,US,North America,Los Angeles,北美洲,美国,洛杉矶,🇺🇸,369 ms,2a01:7e03::2000:fff:fea0:3398,IPv6,美国,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.168.48,2053,true,LAX,US,North America,Los Angeles,北美洲,美国,洛杉矶,🇺🇸,370 ms,2a01:7e03::2000:cff:fea2:dee6,IPv6,美国,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.166.44,2053,true,FRA,DE,Europe,Frankfurt-am-Main,欧洲,德国,法兰克福,🇩🇪,371 ms,2600:3c17::2000:c0ff:fedf:6ae0,IPv6,德国,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
+106.75.154.64,2053,true,FRA,DE,Europe,Frankfurt-am-Main,欧洲,德国,法兰克福,🇩🇪,383 ms,2600:3c17::2000:7bff:fe7f:389e,IPv6,德国,N/A,63949,Akamai Connected Cloud,https,TLSv1.3,plaintext,http/1.1,off,off,off,X25519MLKEM768,1796778617.000
